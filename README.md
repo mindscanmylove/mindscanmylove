@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Mind Scan 👋
 
 <p align="center">
   <img src="https://komarev.com" alt="Profile Views" />
